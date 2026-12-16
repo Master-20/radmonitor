@@ -1,0 +1,113 @@
+openapi: 3.0.0
+info:
+  title: RadMonitor
+  version: 1.0.0
+paths:
+  "/":
+    get:
+      x-yc-apigateway-integration:
+        type: cloud_functions
+        function_id: d4etgtn4i5qn95cl2mkl
+        payload_format_version: "2.0"
+      responses:
+        "200":
+          description: OK
+  "/assets/style.css":
+    get:
+      x-yc-apigateway-integration:
+        type: cloud_functions
+        function_id: d4etgtn4i5qn95cl2mkl
+        payload_format_version: "2.0"
+      responses:
+        "200":
+          description: OK
+  "/assets/app.js":
+    get:
+      x-yc-apigateway-integration:
+        type: cloud_functions
+        function_id: d4etgtn4i5qn95cl2mkl
+        payload_format_version: "2.0"
+      responses:
+        "200":
+          description: OK
+  "/assets/vendor/chart.umd.js":
+    get:
+      x-yc-apigateway-integration:
+        type: cloud_functions
+        function_id: d4etgtn4i5qn95cl2mkl
+        payload_format_version: "2.0"
+      responses:
+        "200":
+          description: OK
+  "/docs":
+    get:
+      x-yc-apigateway-integration:
+        type: cloud_functions
+        function_id: d4etgtn4i5qn95cl2mkl
+        payload_format_version: "2.0"
+      responses:
+        "200":
+          description: OK
+  "/openapi.json":
+    get:
+      x-yc-apigateway-integration:
+        type: cloud_functions
+        function_id: d4etgtn4i5qn95cl2mkl
+        payload_format_version: "2.0"
+      responses:
+        "200":
+          description: OK
+  "/stations":
+    get:
+      x-yc-apigateway-integration:
+        type: cloud_functions
+        function_id: d4etgtn4i5qn95cl2mkl
+        payload_format_version: "2.0"
+      responses:
+        "200":
+          description: OK
+  "/stations/{station}/current":
+    get:
+      parameters:
+        - name: station
+          in: path
+          required: true
+          schema:
+            type: string
+      x-yc-apigateway-integration:
+        type: cloud_functions
+        function_id: d4etgtn4i5qn95cl2mkl
+        payload_format_version: "2.0"
+      responses:
+        "200":
+          description: OK
+  "/stations/{station}/history":
+    get:
+      parameters:
+        - name: station
+          in: path
+          required: true
+          schema:
+            type: string
+      x-yc-apigateway-integration:
+        type: cloud_functions
+        function_id: d4etgtn4i5qn95cl2mkl
+        payload_format_version: "2.0"
+      responses:
+        "200":
+          description: OK
+  "/stations/{station}/measurements":
+    get:
+      parameters:
+        - name: station
+          in: path
+          required: true
+          schema:
+            type: string
+      x-yc-apigateway-integration:
+        type: cloud_functions
+        function_id: d4etgtn4i5qn95cl2mkl
+        payload_format_version: "2.0"
+      responses:
+        "200":
+          description: OK
